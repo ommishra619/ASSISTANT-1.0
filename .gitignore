@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+.venv/
+build/
+app/build/
+server/__pycache__/
+server/.venv/
+*.iml
+*.pyc
+*.pyo
+*.log
+local.properties
+.DS_Store

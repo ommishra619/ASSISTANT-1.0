@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Offline Assistant</string>
+    <string name="device_admin_description">Allows the assistant to manage device policies when provisioned as Device Owner.</string>
+    <string name="accessibility_service_description">Lets the assistant perform actions you explicitly request in supported apps.</string>
+</resources>

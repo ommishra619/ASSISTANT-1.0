@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Server-backed assistant prototype"
+        android:textSize="18sp"
+        android:paddingBottom="12dp" />
+
+    <EditText
+        android:id="@+id/serverUrlInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Server URL"
+        android:inputType="textUri"
+        android:paddingBottom="12dp" />
+
+    <EditText
+        android:id="@+id/promptInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter prompt"
+        android:minLines="3"
+        android:gravity="top"
+        android:inputType="textMultiLine"
+        android:paddingBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnVoiceInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Speak Command" />
+
+    <Button
+        android:id="@+id/btnPermissions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Request Permissions" />
+
+    <Button
+        android:id="@+id/btnStartAssistant"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send to Server" />
+
+</LinearLayout>
